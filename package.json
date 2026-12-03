@@ -1,0 +1,20 @@
+{
+  "name": "luodian-mop-iridescence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "螺钿镶嵌排片与薄膜干涉虹彩预览系统 (TypeScript + WebGPU + IndexedDB)",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 127.0.0.1 --port 5180",
+    "verify": "esbuild scripts/verify.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/verify.mjs && node node_modules/.cache/verify.mjs",
+    "smoke": "node scripts/browser-smoke.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.5",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7"
+  }
+}

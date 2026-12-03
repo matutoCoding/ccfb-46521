@@ -13,6 +13,12 @@ credentials*.json
 .npmrc
 .pypirc
 node_modules/
+dist/
 __pycache__/
 .venv/
 venv/
+
+# 本地测试/临时产物
+.tmp-*/
+npm-install.log
+scripts/shots/
